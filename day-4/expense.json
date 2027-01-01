@@ -1,0 +1,18 @@
+{
+  "members": [
+    "Rohit",
+    "Mohit"
+  ],
+  "expenses": [
+    {
+      "payer": "Rohit",
+      "description": "groc",
+      "amount": 100.0
+    },
+    {
+      "payer": "Mohit",
+      "description": "groc",
+      "amount": 100.0
+    }
+  ]
+}
